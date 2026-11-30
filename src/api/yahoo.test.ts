@@ -18,6 +18,8 @@ import {
   isAuthenticated,
   yahooPosition,
   clearYahooHistoryCache,
+  getAuthUrl,
+  validateOAuthState,
 } from './yahoo';
 
 describe('NFL_GAME_KEYS', () => {
@@ -1624,5 +1626,42 @@ describe('buildYahooLineups', () => {
 
   it('leaves out a week whose points failed to load', () => {
     expect(buildYahooLineups(rosters, slots, pointsFor, new Set([1]))).toHaveLength(0);
+  });
+});
+
+describe('yahoo OAuth state (CSRF)', () => {
+  afterEach(() => {
+    vi.unstubAllGlobals();
+    sessionStorage.clear();
+  });
+
+  async function startLogin(state: string) {
+    vi.stubGlobal('fetch', vi.fn(async () => jsonResponse({ authUrl: 'https://yahoo.test/auth', state })));
+    await getAuthUrl();
+  }
+
+  it('accepts the returned state in the same tab', async () => {
+    await startLogin('nonce.abc');
+    expect(validateOAuthState('nonce.abc')).toBe(true);
+  });
+
+  it('accepts it when the return lands in a new tab with no session storage', async () => {
+    await startLogin('nonce.abc');
+    sessionStorage.clear();
+    expect(validateOAuthState('nonce.abc')).toBe(true);
+  });
+
+  it('is single use and rejects a different or missing state', async () => {
+    await startLogin('nonce.abc');
+    expect(validateOAuthState('other')).toBe(false);
+    expect(validateOAuthState('nonce.abc')).toBe(false);
+    expect(validateOAuthState('')).toBe(false);
+  });
+
+  it('rejects a stale localStorage state older than 30 minutes', async () => {
+    await startLogin('nonce.abc');
+    sessionStorage.clear();
+    localStorage.setItem('yahoo_oauth_state', JSON.stringify({ state: 'nonce.abc', at: Date.now() - 31 * 60 * 1000 }));
+    expect(validateOAuthState('nonce.abc')).toBe(false);
   });
 });

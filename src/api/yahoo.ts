@@ -21,8 +21,8 @@ const STORAGE_KEYS = {
 // Tokens live in localStorage so the login survives closing the tab: the
 // long-lived refresh token silently mints new access tokens (yahooFetch
 // refreshes on expiry), so one login carries through draft season. The
-// OAuth state stays in sessionStorage on purpose — CSRF protection should
-// be scoped to the tab that started the flow.
+// OAuth state is kept in sessionStorage and, with a 30 minute expiry, in
+// localStorage too (see getAuthUrl), so a return in a new tab still verifies.
 //
 // Earlier builds kept tokens in sessionStorage; migrate any that are still
 // there so an in-flight session isn't logged out by the upgrade.
@@ -150,30 +150,54 @@ export async function getAuthUrl(forceLogin = false): Promise<string> {
   }
   const data = await response.json();
 
-  // Store state in sessionStorage for CSRF validation
+  // Store state for CSRF validation. sessionStorage is the tab-scoped copy;
+  // the localStorage copy (with a timestamp) covers the return landing in a
+  // new tab or after the session copy was lost, which is how Yahoo sign-ins
+  // from phone browsers and in-app webviews came back as "CSRF validation
+  // failed" (Sentry 7636987591). Same origin either way: the server only
+  // returns to the origin that asked (see allowedFrontendBase).
   if (data.state) {
     safeSessionStorage.setItem(STORAGE_KEYS.OAUTH_STATE, data.state);
+    safeLocalStorage.setItem(
+      STORAGE_KEYS.OAUTH_STATE,
+      JSON.stringify({ state: data.state, at: Date.now() }),
+    );
   }
 
   return data.authUrl;
 }
 
+// A login round trip is a minute or two; anything older is abandoned.
+const OAUTH_STATE_TTL_MS = 30 * 60 * 1000;
+
+function readLocalOAuthState(): string | null {
+  try {
+    const raw = safeLocalStorage.getItem(STORAGE_KEYS.OAUTH_STATE);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as { state?: unknown; at?: unknown };
+    if (typeof parsed?.state !== 'string' || typeof parsed.at !== 'number') return null;
+    if (Date.now() - parsed.at > OAUTH_STATE_TTL_MS) return null;
+    return parsed.state;
+  } catch {
+    return null;
+  }
+}
+
 // Validate OAuth state for CSRF protection
 export function validateOAuthState(receivedState: string): boolean {
-  const storedState = safeSessionStorage.getItem(STORAGE_KEYS.OAUTH_STATE);
+  const sessionState = safeSessionStorage.getItem(STORAGE_KEYS.OAUTH_STATE);
+  const localState = readLocalOAuthState();
   // Clear the stored state after validation attempt
-  safeSessionStorage.removeItem(STORAGE_KEYS.OAUTH_STATE);
+  clearOAuthState();
 
-  if (!storedState || !receivedState) {
-    return false;
-  }
-
-  return storedState === receivedState;
+  if (!receivedState) return false;
+  return receivedState === sessionState || receivedState === localState;
 }
 
 // Clear OAuth state (call on auth failure)
 export function clearOAuthState(): void {
   safeSessionStorage.removeItem(STORAGE_KEYS.OAUTH_STATE);
+  safeLocalStorage.removeItem(STORAGE_KEYS.OAUTH_STATE);
 }
 
 // The OAuth round trip is a full page load, so the route and league the user
@@ -1867,7 +1891,9 @@ export async function enrichPlayersWithStats(
   if (failedRosterWeeks.size > 0) gaps.push(`lineups for ${weekList(failedRosterWeeks)}`);
   if (gaps.length > 0) {
     league.loadIncomplete = `Yahoo throttled some requests, so this league is missing ${gaps.join('; ')}. Refresh in a minute to fill the gaps.`;
-    logger.warn('[Yahoo] load incomplete (throttled or failed calls)', {
+    // Expected under Yahoo throttling and already shown to the user via
+    // loadIncomplete, so a breadcrumb for later errors, not an event.
+    logger.notice('[Yahoo] load incomplete (throttled or failed calls)', {
       playerBatches: failedPlayerBatches,
       scoreboardWeeks: failedScoreboardWeeks.size,
       statWeeks: failedStatWeeks.size,

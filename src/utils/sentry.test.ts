@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { scrub, scrubString, isBenignError, isExpectedUserError, isProductionHost } from './sentry';
+import { scrub, scrubString, isBenignError, isExpectedUserError, isThirdPartyNoise, isProductionHost } from './sentry';
 import type { ErrorEvent } from '@sentry/react';
 
 // The homepage manifesto promises "anonymized error logs". These tests pin the
@@ -177,6 +177,12 @@ describe('isExpectedUserError', () => {
     expect(isExpectedUserError(exception('Token refresh failed (503) - please try again'))).toBe(false);
   });
 
+  it('drops season-probe refusals (ESPN 401 older seasons, Yahoo 403 not in this league)', () => {
+    expect(isExpectedUserError({ message: '[ESPN History] Could not load season 2023: ESPN only shares older seasons with your cookies (401). Add espn_s2 and SWID to see them.' } as ErrorEvent)).toBe(true);
+    expect(isExpectedUserError({ message: '[Yahoo H2H] Could not load season [redacted]: Yahoo API error: 403 - You are not allowed to view this page because you are not in this league.' } as ErrorEvent)).toBe(true);
+    expect(isExpectedUserError({ message: '[Yahoo History] Could not load season 461.l.268347: Yahoo API error: 403 - You are not allowed to view this page because you are not in this league.' } as ErrorEvent)).toBe(true);
+  });
+
   it('keeps server failures and any Yahoo 403', () => {
     // Yahoo access went live 2026-10-02, so even the old lockdown wording is
     // real breakage again and must report.
@@ -200,5 +206,24 @@ describe('isProductionHost', () => {
     expect(isProductionHost('fantasy-focus-distractions.web.app')).toBe(false);
     expect(isProductionHost('krool.github.io')).toBe(false);
     expect(isProductionHost('localhost')).toBe(false);
+  });
+});
+
+describe('isThirdPartyNoise', () => {
+  const withFrames = (value: string, filenames: string[]): ErrorEvent =>
+    ({ exception: { values: [{ value, stacktrace: { frames: filenames.map(filename => ({ filename })) } }] } }) as ErrorEvent;
+
+  it('drops an error whose only frames are anonymous or extension code', () => {
+    expect(isThirdPartyNoise(withFrames('_0x25afe6 is not defined', ['<anonymous>', '<anonymous>']))).toBe(true);
+    expect(isThirdPartyNoise(withFrames('x', ['chrome-extension://abc/content.js']))).toBe(true);
+  });
+
+  it('keeps errors with any frame from the app bundle', () => {
+    expect(isThirdPartyNoise(withFrames('boom', ['<anonymous>', 'https://fantasyfootballanalyzer.app/assets/index-abc.js']))).toBe(false);
+  });
+
+  it('keeps events with no stack frames (captured messages)', () => {
+    expect(isThirdPartyNoise({ message: '[leagueCache] Failed' } as ErrorEvent)).toBe(false);
+    expect(isThirdPartyNoise({ exception: { values: [{ value: 'x' }] } } as ErrorEvent)).toBe(false);
   });
 });

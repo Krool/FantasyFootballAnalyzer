@@ -140,6 +140,13 @@ const EXPECTED_USER_ERROR = new RegExp(
     'Token refresh failed \\(401\\)',
     'Not authenticated with Yahoo \\(401\\)',
     'Invalid call to runtime\\.sendMessage',
+    // History/H2H season probes: the loop walks back through past seasons and
+    // stops at the first one the platform refuses. ESPN only shares older
+    // seasons with cookies (401), and Yahoo 403s a prior-season league the
+    // user was not in. Both are the probe's exit, not a defect. The text stays
+    // in the console, so it still shows as a breadcrumb on any later event.
+    'ESPN only shares older seasons with your cookies \\(401\\)',
+    'Yahoo API error: 403 - .*not in this league',
   ].join('|'),
   'i',
 );
@@ -162,6 +169,27 @@ export function isExpectedUserError(event: Sentry.ErrorEvent): boolean {
   return fromException || fromMessage;
 }
 
+// Events whose every stack frame is anonymous or from a browser extension are
+// injected scripts (in-app browsers, extensions, obfuscated ad code), not our
+// bundle: e.g. "ReferenceError: _0x25afe6 is not defined" at
+// "_0x2355aa(<anonymous>)". Events with no frames (captured messages) and
+// events with any frame from a real URL (our own /assets bundle) are kept.
+// Exported for tests.
+export function isThirdPartyNoise(event: Sentry.ErrorEvent): boolean {
+  const values = event.exception?.values;
+  if (!values?.length) return false;
+  const frames = values.flatMap(v => v.stacktrace?.frames ?? []);
+  if (frames.length === 0) return false;
+  return frames.every(f => {
+    const file = f.filename || f.abs_path || '';
+    return (
+      file === '' ||
+      file === '<anonymous>' ||
+      /^(chrome|moz|safari|safari-web)-extension:/i.test(file)
+    );
+  });
+}
+
 export function initSentry() {
   if (!ENABLED) return;
   Sentry.init({
@@ -177,7 +205,7 @@ export function initSentry() {
       // Drop self-healing deploy churn, dropped-fetch noise, and explained
       // user situations before they count against quota. Scrub everything
       // that survives.
-      if (isBenignError(event) || isExpectedUserError(event)) return null;
+      if (isBenignError(event) || isExpectedUserError(event) || isThirdPartyNoise(event)) return null;
       return scrub(event);
     },
     beforeBreadcrumb(crumb) {

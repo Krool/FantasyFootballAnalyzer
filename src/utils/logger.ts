@@ -53,6 +53,12 @@ export const logger = {
   info: (...args: unknown[]) => {
     if (isDev && !isTest) console.info(...args);
   },
+  // Expected, informational conditions. Always reaches the console (Sentry's
+  // console integration turns it into a breadcrumb on any later event) but is
+  // never sent as an event of its own.
+  notice: (...args: unknown[]) => {
+    console.info(...args);
+  },
   warn: (...args: unknown[]) => {
     console.warn(...args);
     if (!isDev) report('warning', args);
