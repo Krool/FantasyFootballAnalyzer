@@ -162,6 +162,30 @@ describe('cacheLeague quota eviction', () => {
     expect(loadCachedLeague('sleeper', 'L1', 2024)).not.toBeNull();
   });
 
+  it('keeps evicting oldest-first until the new league fits, never its own key', () => {
+    plant('A', 2020, 100);
+    plant('B', 2021, 200);
+    plant('C', 2022, 300);
+
+    // The new entry only fits once two other leagues are gone.
+    const realSetItem = Storage.prototype.setItem;
+    const spy = vi.spyOn(Storage.prototype, 'setItem').mockImplementation(function (
+      this: Storage,
+      k: string,
+      v: string,
+    ) {
+      if (this.length >= 2) throw new DOMException('exceeded quota', 'QuotaExceededError');
+      realSetItem.call(this, k, v);
+    });
+    cacheLeague(makeLeague({ id: 'L1', season: 2024 }));
+    spy.mockRestore();
+
+    expect(loadCachedLeague('sleeper', 'L1', 2024)).not.toBeNull();
+    expect(localStorage.getItem('ffa:league:v6:sleeper:A:2020')).toBeNull();
+    expect(localStorage.getItem('ffa:league:v6:sleeper:B:2021')).toBeNull();
+    expect(loadCachedLeague('sleeper', 'C', 2022)).not.toBeNull();
+  });
+
   it('swallows the error (no throw) when quota is hit with nothing to evict', () => {
     const spy = vi.spyOn(Storage.prototype, 'setItem').mockImplementation(() => {
       throw new DOMException('exceeded quota', 'QuotaExceededError');

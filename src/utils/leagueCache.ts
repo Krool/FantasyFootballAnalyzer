@@ -97,32 +97,47 @@ export function cacheLeague(league: League): void {
   }
   const entry: CacheEntry = { league, savedAt: Date.now() };
   const payload = JSON.stringify(entry);
+  const ownKey = keyForLeague(league);
   try {
-    localStorage.setItem(keyForLeague(league), payload);
+    localStorage.setItem(ownKey, payload);
+    return;
   } catch {
-    // Quota hit (full ESPN seasons are megabytes): evict the oldest cached
-    // league and retry once, instead of silently never caching again.
-    try {
-      const oldest = findOldestEntryKey();
-      if (oldest) {
-        localStorage.removeItem(oldest);
-        localStorage.setItem(keyForLeague(league), payload);
-        logger.warn('[leagueCache] Evicted oldest cached league to make room:', oldest);
-        return;
-      }
-    } catch {
-      // fall through to the warning below
-    }
-    logger.warn('[leagueCache] Failed to persist league (quota), even after eviction');
+    // Quota hit (full ESPN seasons are megabytes): evict the oldest OTHER
+    // cached leagues one at a time until this one fits. A single eviction was
+    // not enough when the freed entry was smaller than the new one, which
+    // left users with no cache at all (Sentry 7735855337).
   }
+  const evicted: string[] = [];
+  // Bounded, and the scan sits inside the try: blocked storage throws on
+  // length/key access and must not loop or escape.
+  for (let i = 0; i < 100; i++) {
+    try {
+      const oldest = findOldestEntryKey(ownKey);
+      if (!oldest) break;
+      localStorage.removeItem(oldest);
+      evicted.push(oldest);
+      localStorage.setItem(ownKey, payload);
+      // Informational: eviction is the cache doing its job.
+      logger.notice('[leagueCache] Evicted oldest cached league to make room:', evicted.length);
+      return;
+    } catch {
+      // Still no room: evict the next one.
+    }
+  }
+  // Nothing left to evict and it still does not fit: the snapshot alone is
+  // larger than the quota (or storage is blocked). That one is worth knowing.
+  logger.warn('[leagueCache] Failed to persist league (quota), even after eviction', {
+    payloadChars: payload.length,
+    evicted: evicted.length,
+  });
 }
 
-function findOldestEntryKey(): string | null {
+function findOldestEntryKey(excludeKey: string): string | null {
   let oldestKey: string | null = null;
   let oldestAt = Infinity;
   for (let i = 0; i < localStorage.length; i++) {
     const key = localStorage.key(i);
-    if (!key || !key.startsWith(KEY_PREFIX)) continue;
+    if (!key || key === excludeKey || !key.startsWith(KEY_PREFIX)) continue;
     try {
       const entry = JSON.parse(localStorage.getItem(key) ?? '') as CacheEntry;
       const at = entry?.savedAt ?? 0;
