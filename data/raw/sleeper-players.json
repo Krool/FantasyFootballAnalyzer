@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-11-30T04:04:30.912Z",
+ "fetchedAt": "2026-11-30T23:54:50.533Z",
  "data": {
   "players": [
    {
@@ -131,7 +131,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 13,
-    "depthChartOrder": 2
+    "depthChartOrder": 3
    },
    {
     "sleeperId": "1373",
@@ -815,8 +815,8 @@
     "pos": "QB",
     "team": "CLE",
     "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
+    "injuryStatus": "Out",
+    "injuryBodyPart": "Knee",
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 9,
@@ -937,7 +937,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 9,
-    "depthChartOrder": 3
+    "depthChartOrder": null
    },
    {
     "sleeperId": "4137",
@@ -1587,7 +1587,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 8,
-    "depthChartOrder": 1
+    "depthChartOrder": null
    },
    {
     "sleeperId": "5119",
@@ -1876,13 +1876,26 @@
     "depthChartOrder": 5
    },
    {
+    "sleeperId": "5870",
+    "name": "Daniel Jones",
+    "pos": "QB",
+    "team": "ATL",
+    "status": "Active",
+    "injuryStatus": null,
+    "injuryBodyPart": null,
+    "injuryNotes": null,
+    "injuryStartDate": null,
+    "yearsExp": 7,
+    "depthChartOrder": null
+   },
+   {
     "sleeperId": "5872",
     "name": "Deebo Samuel Sr.",
     "pos": "WR",
     "team": "SF",
     "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
+    "injuryStatus": "Questionable",
+    "injuryBodyPart": "Shoulder",
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 7,
@@ -2232,8 +2245,8 @@
     "pos": "QB",
     "team": "TB",
     "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
+    "injuryStatus": "Out",
+    "injuryBodyPart": "Coach's Decision",
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 7,
@@ -2250,7 +2263,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 7,
-    "depthChartOrder": 2
+    "depthChartOrder": null
    },
    {
     "sleeperId": "6271",
@@ -2734,6 +2747,19 @@
     "depthChartOrder": null
    },
    {
+    "sleeperId": "6920",
+    "name": "Isaiah Hodgins",
+    "pos": "WR",
+    "team": "PIT",
+    "status": "Active",
+    "injuryStatus": null,
+    "injuryBodyPart": null,
+    "injuryNotes": null,
+    "injuryStartDate": null,
+    "yearsExp": 6,
+    "depthChartOrder": null
+   },
+   {
     "sleeperId": "6927",
     "name": "Quez Watkins",
     "pos": "WR",
@@ -2812,6 +2838,19 @@
     "depthChartOrder": 2
    },
    {
+    "sleeperId": "7039",
+    "name": "Cody White",
+    "pos": "WR",
+    "team": "MIN",
+    "status": "Active",
+    "injuryStatus": null,
+    "injuryBodyPart": null,
+    "injuryNotes": null,
+    "injuryStartDate": null,
+    "yearsExp": 6,
+    "depthChartOrder": null
+   },
+   {
     "sleeperId": "7042",
     "name": "Tyler Bass",
     "pos": "K",
@@ -2849,6 +2888,19 @@
     "injuryStartDate": null,
     "yearsExp": 6,
     "depthChartOrder": 2
+   },
+   {
+    "sleeperId": "7050",
+    "name": "Josiah Deguara",
+    "pos": "TE",
+    "team": "SF",
+    "status": "Active",
+    "injuryStatus": null,
+    "injuryBodyPart": null,
+    "injuryNotes": null,
+    "injuryStartDate": null,
+    "yearsExp": 6,
+    "depthChartOrder": null
    },
    {
     "sleeperId": "7066",
@@ -3550,7 +3602,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 5,
-    "depthChartOrder": 5
+    "depthChartOrder": null
    },
    {
     "sleeperId": "7757",
@@ -3915,6 +3967,19 @@
     "injuryStartDate": null,
     "yearsExp": 4,
     "depthChartOrder": 3
+   },
+   {
+    "sleeperId": "8129",
+    "name": "Dameon Pierce",
+    "pos": "RB",
+    "team": "CHI",
+    "status": "Active",
+    "injuryStatus": null,
+    "injuryBodyPart": null,
+    "injuryNotes": null,
+    "injuryStartDate": null,
+    "yearsExp": 4,
+    "depthChartOrder": null
    },
    {
     "sleeperId": "8130",
@@ -4499,7 +4564,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 4,
-    "depthChartOrder": 4
+    "depthChartOrder": null
    },
    {
     "sleeperId": "8225",
@@ -4811,7 +4876,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 4,
-    "depthChartOrder": 3
+    "depthChartOrder": null
    },
    {
     "sleeperId": "8800",
@@ -5429,6 +5494,19 @@
     "name": "Jake Haener",
     "pos": "QB",
     "team": "NYG",
+    "status": "Active",
+    "injuryStatus": null,
+    "injuryBodyPart": null,
+    "injuryNotes": null,
+    "injuryStartDate": null,
+    "yearsExp": 3,
+    "depthChartOrder": null
+   },
+   {
+    "sleeperId": "10217",
+    "name": "Clayton Tune",
+    "pos": "QB",
+    "team": "BUF",
     "status": "Active",
     "injuryStatus": null,
     "injuryBodyPart": null,
@@ -6190,6 +6268,19 @@
     "injuryStartDate": null,
     "yearsExp": 3,
     "depthChartOrder": 6
+   },
+   {
+    "sleeperId": "11439",
+    "name": "Jaleel McLaughlin",
+    "pos": "RB",
+    "team": "LAC",
+    "status": "Active",
+    "injuryStatus": null,
+    "injuryBodyPart": null,
+    "injuryNotes": null,
+    "injuryStartDate": null,
+    "yearsExp": 3,
+    "depthChartOrder": null
    },
    {
     "sleeperId": "11474",
@@ -7359,7 +7450,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 2,
-    "depthChartOrder": 3
+    "depthChartOrder": null
    },
    {
     "sleeperId": "12113",
@@ -7731,8 +7822,8 @@
     "pos": "WR",
     "team": "TB",
     "status": "Active",
-    "injuryStatus": "Questionable",
-    "injuryBodyPart": "Illness",
+    "injuryStatus": null,
+    "injuryBodyPart": null,
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 1,
@@ -10063,7 +10154,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 0,
-    "depthChartOrder": 3
+    "depthChartOrder": null
    },
    {
     "sleeperId": "13342",
@@ -10154,7 +10245,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 0,
-    "depthChartOrder": 3
+    "depthChartOrder": 2
    },
    {
     "sleeperId": "13350",
@@ -10284,7 +10375,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 0,
-    "depthChartOrder": 3
+    "depthChartOrder": null
    },
    {
     "sleeperId": "13404",
@@ -10791,7 +10882,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 0,
-    "depthChartOrder": 4
+    "depthChartOrder": null
    },
    {
     "sleeperId": "13582",
@@ -10929,9 +11020,9 @@
     "pos": "WR",
     "team": "ARI",
     "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
-    "injuryNotes": null,
+    "injuryStatus": "Questionable",
+    "injuryBodyPart": "Quadriceps",
+    "injuryNotes": "Bruise",
     "injuryStartDate": null,
     "yearsExp": 0,
     "depthChartOrder": 2
