@@ -100,8 +100,12 @@ export function scrub<T>(value: T): T {
 //     this app rejects with an Event; it comes from scripts injected by
 //     in-app browsers (Reddit's iOS webview, 2026-09-06) and extensions,
 //     and carries no stack to act on.
+//   - An undefined `_0x…` name: hex names are javascript-obfuscator's
+//     signature, carried by extension and adware scripts. Vite's minifier never
+//     emits them, so it is never this app (Sentry 2026-11-18, culprit
+//     `_0x2355aa(<anonymous>)`).
 const BENIGN_ERROR =
-  /(failed to fetch|error loading) dynamically imported module|importing a module script failed|loading chunk \d+ failed|unable to preload css|load failed|failed to fetch|networkerror when attempting to fetch|^event `\w+` \(type=\w+\) captured as promise rejection/i;
+  /(failed to fetch|error loading) dynamically imported module|importing a module script failed|loading chunk \d+ failed|unable to preload css|load failed|failed to fetch|networkerror when attempting to fetch|^event `\w+` \(type=\w+\) captured as promise rejection|\b_0x[0-9a-f]{4,} is not defined|can't find variable: _0x[0-9a-f]{4,}/i;
 
 // Expected user-situation failures: the UI already explains each of these to
 // the person who caused it, and there is nothing for us to fix, so reporting

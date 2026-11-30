@@ -135,6 +135,13 @@ describe('isBenignError', () => {
     expect(isBenignError(exception('Non-Error promise rejection captured with value: boom'))).toBe(false);
   });
 
+  it('drops undefined obfuscated `_0x` names (injected scripts)', () => {
+    expect(isBenignError(exception('_0x25afe6 is not defined'))).toBe(true);
+    expect(isBenignError(exception("Can't find variable: _0x25afe6"))).toBe(true);
+    // An ordinary undefined name is a real bug.
+    expect(isBenignError(exception('leagueData is not defined'))).toBe(false);
+  });
+
   it('keeps real application errors', () => {
     expect(isBenignError(exception("Cannot read properties of undefined (reading 'name')"))).toBe(false);
     // A real server error returns a response and throws a descriptive message,
