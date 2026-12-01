@@ -202,7 +202,9 @@ export function initSentry() {
     environment: 'production',
     // No IP, no cookies. Sentry.init installs window.onerror and
     // unhandledrejection handlers, so async fetch failures are caught too.
-    sendDefaultPii: false,
+    // v11 replaced sendDefaultPii with dataCollection, whose defaults collect
+    // user info and cookies, so switch both off explicitly.
+    dataCollection: { userInfo: false, cookies: false },
     // Errors only. Performance tracing would burn the free-tier quota.
     tracesSampleRate: 0,
     beforeSend(event) {
