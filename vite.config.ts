@@ -108,10 +108,11 @@ export default defineConfig({
         // kill, and one dead shared chunk takes every page importing it down
         // (2026-10-06: a 1.4KB shared chunk blocked in iOS Safari broke /draft,
         // /rankings, /values and /draft-room). Rollup folds chunks under this
-        // size into a chunk that always loads alongside them. Cost measured
+        // size into their consumers (Rolldown: experimentalInlineCommonChunks;
+        // Rollup had experimentalMinChunkSize). Cost measured
         // 2026-10-06: ~19KB of small shared UI (TeamLink, NflTeamLabel) moved
         // into the entry; the draft pool stays in a lazy chunk (33 -> 20 files).
-        experimentalMinChunkSize: 20_000,
+        codeSplitting: { experimentalInlineCommonChunks: { maxSize: 20_000 } },
         // Hex fingerprints: no mixed-case letter runs for a URL filter rule
         // to match by accident.
         hashCharacters: 'hex',
