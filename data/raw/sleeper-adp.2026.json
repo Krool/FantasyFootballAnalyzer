@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-02T08:26:40.781Z",
+ "fetchedAt": "2026-12-02T18:04:46.698Z",
  "data": {
   "players": [
    {
@@ -2826,7 +2826,7 @@
    {
     "name": "Jauan Jennings",
     "pos": "WR",
-    "team": "MIN",
+    "team": "FA",
     "adpHalfPpr": 230.8,
     "adpPpr": 212.8,
     "adpStd": 123.2,
@@ -5826,7 +5826,7 @@
    {
     "name": "James Proche II",
     "pos": "WR",
-    "team": "FA",
+    "team": "TEN",
     "adpHalfPpr": null,
     "adpPpr": null,
     "adpStd": null,
@@ -8164,6 +8164,18 @@
     "ptsStd": 46.4
    },
    {
+    "name": "Justin Tucker",
+    "pos": "K",
+    "team": "KC",
+    "adpHalfPpr": null,
+    "adpPpr": null,
+    "adpStd": null,
+    "adp2qb": 386.2,
+    "ptsHalfPpr": 70,
+    "ptsPpr": 70,
+    "ptsStd": 70
+   },
+   {
     "name": "Ty Simpson",
     "pos": "QB",
     "team": "LAR",
@@ -9138,7 +9150,7 @@
    {
     "name": "LaJohntay Wester",
     "pos": "WR",
-    "team": "FA",
+    "team": "NYG",
     "adpHalfPpr": null,
     "adpPpr": null,
     "adpStd": null,

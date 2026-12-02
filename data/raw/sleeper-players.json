@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-02T08:26:40.719Z",
+ "fetchedAt": "2026-12-02T18:04:46.651Z",
  "data": {
   "players": [
    {
@@ -373,8 +373,8 @@
     "pos": "QB",
     "team": "NYG",
     "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
+    "injuryStatus": "Questionable",
+    "injuryBodyPart": "Hamstring",
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 11,
@@ -1184,7 +1184,7 @@
     "injuryNotes": "Fracture",
     "injuryStartDate": null,
     "yearsExp": 9,
-    "depthChartOrder": 6
+    "depthChartOrder": 7
    },
    {
     "sleeperId": "4464",
@@ -2617,19 +2617,6 @@
     "depthChartOrder": 4
    },
    {
-    "sleeperId": "6847",
-    "name": "Devin Duvernay",
-    "pos": "WR",
-    "team": "ARI",
-    "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
-    "injuryNotes": null,
-    "injuryStartDate": null,
-    "yearsExp": 6,
-    "depthChartOrder": null
-   },
-   {
     "sleeperId": "6850",
     "name": "Harrison Bryant",
     "pos": "TE",
@@ -3176,19 +3163,6 @@
     "depthChartOrder": 1
    },
    {
-    "sleeperId": "7561",
-    "name": "Elijah Mitchell",
-    "pos": "RB",
-    "team": "PHI",
-    "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
-    "injuryNotes": null,
-    "injuryStartDate": null,
-    "yearsExp": 5,
-    "depthChartOrder": null
-   },
-   {
     "sleeperId": "7562",
     "name": "Tutu Atwell",
     "pos": "WR",
@@ -3382,19 +3356,6 @@
     "injuryStartDate": null,
     "yearsExp": 5,
     "depthChartOrder": 4
-   },
-   {
-    "sleeperId": "7597",
-    "name": "Kenny Yeboah",
-    "pos": "TE",
-    "team": "ARI",
-    "status": "Active",
-    "injuryStatus": "Questionable",
-    "injuryBodyPart": "Undisclosed",
-    "injuryNotes": null,
-    "injuryStartDate": null,
-    "yearsExp": 5,
-    "depthChartOrder": 5
    },
    {
     "sleeperId": "7600",
@@ -4265,7 +4226,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 4,
-    "depthChartOrder": 1
+    "depthChartOrder": 2
    },
    {
     "sleeperId": "8168",
@@ -5669,7 +5630,7 @@
     "injuryNotes": "Fracture",
     "injuryStartDate": null,
     "yearsExp": 3,
-    "depthChartOrder": 8
+    "depthChartOrder": 9
    },
    {
     "sleeperId": "10234",
@@ -5838,7 +5799,7 @@
     "injuryNotes": "Surgery",
     "injuryStartDate": null,
     "yearsExp": 3,
-    "depthChartOrder": 9
+    "depthChartOrder": 10
    },
    {
     "sleeperId": "11056",
@@ -6021,19 +5982,6 @@
     "injuryStartDate": null,
     "yearsExp": 3,
     "depthChartOrder": 3
-   },
-   {
-    "sleeperId": "11257",
-    "name": "Shedrick Jackson",
-    "pos": "WR",
-    "team": "ARI",
-    "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
-    "injuryNotes": null,
-    "injuryStartDate": null,
-    "yearsExp": 3,
-    "depthChartOrder": null
    },
    {
     "sleeperId": "11261",
@@ -7164,7 +7112,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 2,
-    "depthChartOrder": 6
+    "depthChartOrder": 5
    },
    {
     "sleeperId": "11729",
@@ -7583,19 +7531,6 @@
     "depthChartOrder": 5
    },
    {
-    "sleeperId": "12457",
-    "name": "Jaydon Blue",
-    "pos": "RB",
-    "team": "PHI",
-    "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
-    "injuryNotes": null,
-    "injuryStartDate": null,
-    "yearsExp": 1,
-    "depthChartOrder": null
-   },
-   {
     "sleeperId": "12460",
     "name": "Antwane Wells Jr.",
     "pos": "WR",
@@ -7853,7 +7788,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 1,
-    "depthChartOrder": 6
+    "depthChartOrder": 7
    },
    {
     "sleeperId": "12490",
@@ -8009,7 +7944,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 1,
-    "depthChartOrder": 2
+    "depthChartOrder": 1
    },
    {
     "sleeperId": "12502",
@@ -8069,8 +8004,8 @@
     "pos": "TE",
     "team": "CLE",
     "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
+    "injuryStatus": "Questionable",
+    "injuryBodyPart": "Concussion",
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 1,
@@ -8420,8 +8355,8 @@
     "pos": "WR",
     "team": "TEN",
     "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
+    "injuryStatus": "Questionable",
+    "injuryBodyPart": "Shoulder",
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 1,
@@ -9153,7 +9088,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 1,
-    "depthChartOrder": null
+    "depthChartOrder": 4
    },
    {
     "sleeperId": "12984",
@@ -9798,7 +9733,7 @@
     "pos": "WR",
     "team": "WAS",
     "status": "Active",
-    "injuryStatus": "Doubtful",
+    "injuryStatus": "Out",
     "injuryBodyPart": "Knee - Meniscus",
     "injuryNotes": "Surgery",
     "injuryStartDate": null,
