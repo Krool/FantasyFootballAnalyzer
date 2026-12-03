@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-03T13:04:23.324Z",
+ "fetchedAt": "2026-12-03T22:02:17.044Z",
  "data": {
   "players": [
    {
@@ -118,7 +118,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 14,
-    "depthChartOrder": null
+    "depthChartOrder": 2
    },
    {
     "sleeperId": "1339",
@@ -1829,8 +1829,8 @@
     "pos": "WR",
     "team": "PIT",
     "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
+    "injuryStatus": "Questionable",
+    "injuryBodyPart": "Groin",
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 7,
@@ -2479,8 +2479,8 @@
     "pos": "QB",
     "team": "CIN",
     "status": "Active",
-    "injuryStatus": "Questionable",
-    "injuryBodyPart": "Ankle",
+    "injuryStatus": null,
+    "injuryBodyPart": null,
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 6,
@@ -2562,7 +2562,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 6,
-    "depthChartOrder": null
+    "depthChartOrder": 6
    },
    {
     "sleeperId": "6801",
@@ -2604,19 +2604,6 @@
     "depthChartOrder": 1
    },
    {
-    "sleeperId": "6806",
-    "name": "J.K. Dobbins",
-    "pos": "RB",
-    "team": "DEN",
-    "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
-    "injuryNotes": null,
-    "injuryStartDate": null,
-    "yearsExp": 6,
-    "depthChartOrder": null
-   },
-   {
     "sleeperId": "6813",
     "name": "Jonathan Taylor",
     "pos": "RB",
@@ -2635,8 +2622,8 @@
     "pos": "WR",
     "team": "PIT",
     "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
+    "injuryStatus": "Questionable",
+    "injuryBodyPart": "Foot",
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 6,
@@ -2657,7 +2644,7 @@
    },
    {
     "sleeperId": "6828",
-    "name": "AJ Dillon",
+    "name": "A.J. Dillon",
     "pos": "RB",
     "team": "PHI",
     "status": "Active",
@@ -3428,8 +3415,8 @@
     "pos": "TE",
     "team": "PIT",
     "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
+    "injuryStatus": "Questionable",
+    "injuryBodyPart": "Illness",
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 5,
@@ -3558,8 +3545,8 @@
     "pos": "TE",
     "team": "CAR",
     "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
+    "injuryStatus": "Questionable",
+    "injuryBodyPart": "Knee",
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 5,
@@ -4078,8 +4065,8 @@
     "pos": "RB",
     "team": "BUF",
     "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
+    "injuryStatus": "Questionable",
+    "injuryBodyPart": "Illness",
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 4,
@@ -4395,7 +4382,7 @@
     "injuryNotes": "Surgery",
     "injuryStartDate": null,
     "yearsExp": 4,
-    "depthChartOrder": 7
+    "depthChartOrder": 6
    },
    {
     "sleeperId": "8194",
@@ -6696,7 +6683,7 @@
     "injuryNotes": "Fracture",
     "injuryStartDate": null,
     "yearsExp": 2,
-    "depthChartOrder": 6
+    "depthChartOrder": 5
    },
    {
     "sleeperId": "11596",
@@ -7635,6 +7622,19 @@
     "depthChartOrder": 5
    },
    {
+    "sleeperId": "12457",
+    "name": "Jaydon Blue",
+    "pos": "RB",
+    "team": "PHI",
+    "status": "Active",
+    "injuryStatus": null,
+    "injuryBodyPart": null,
+    "injuryNotes": null,
+    "injuryStartDate": null,
+    "yearsExp": 1,
+    "depthChartOrder": null
+   },
+   {
     "sleeperId": "12460",
     "name": "Antwane Wells Jr.",
     "pos": "WR",
@@ -8100,7 +8100,7 @@
     "injuryNotes": "Sprain",
     "injuryStartDate": null,
     "yearsExp": 1,
-    "depthChartOrder": 8
+    "depthChartOrder": 7
    },
    {
     "sleeperId": "12506",
@@ -8523,7 +8523,7 @@
     "name": "Tyler Shough",
     "pos": "QB",
     "team": "NO",
-    "status": "Inactive",
+    "status": "Active",
     "injuryStatus": "Out",
     "injuryBodyPart": "Shoulder - AC Joint",
     "injuryNotes": null,
@@ -9413,7 +9413,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 1,
-    "depthChartOrder": 9
+    "depthChartOrder": 8
    },
    {
     "sleeperId": "13179",
@@ -10032,8 +10032,8 @@
     "pos": "WR",
     "team": "ATL",
     "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
+    "injuryStatus": "Questionable",
+    "injuryBodyPart": "Hamstring",
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 0,
@@ -10206,7 +10206,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 0,
-    "depthChartOrder": 7
+    "depthChartOrder": 6
    },
    {
     "sleeperId": "13343",
@@ -10349,7 +10349,7 @@
     "injuryNotes": "Soreness",
     "injuryStartDate": null,
     "yearsExp": 0,
-    "depthChartOrder": 10
+    "depthChartOrder": 9
    },
    {
     "sleeperId": "13394",
@@ -11331,19 +11331,6 @@
     "name": "Patrick Gurd",
     "pos": "TE",
     "team": "LV",
-    "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
-    "injuryNotes": null,
-    "injuryStartDate": null,
-    "yearsExp": 0,
-    "depthChartOrder": null
-   },
-   {
-    "sleeperId": "13923",
-    "name": "Joshua Pitsenberger",
-    "pos": "RB",
-    "team": "HOU",
     "status": "Active",
     "injuryStatus": null,
     "injuryBodyPart": null,
