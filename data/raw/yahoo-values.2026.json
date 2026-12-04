@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-04T11:28:55.002Z",
+ "fetchedAt": "2026-12-04T19:34:41.557Z",
  "data": {
   "players": [
    {
@@ -60,6 +60,13 @@
     "avgCost": 1.4
    },
    {
+    "name": "Patrick Mahomes",
+    "team": "KC",
+    "pos": "QB",
+    "avgPick": 102.5,
+    "avgCost": 2
+   },
+   {
     "name": "CeeDee Lamb",
     "team": "DAL",
     "pos": "WR",
@@ -79,13 +86,6 @@
     "pos": "QB",
     "avgPick": 105.7,
     "avgCost": 1
-   },
-   {
-    "name": "Patrick Mahomes",
-    "team": "KC",
-    "pos": "QB",
-    "avgPick": 102.5,
-    "avgCost": 2
    },
    {
     "name": "Jordan Love",
@@ -121,6 +121,13 @@
     "pos": "RB",
     "avgPick": 2.1,
     "avgCost": 70.9
+   },
+   {
+    "name": "Kenneth Walker III",
+    "team": "KC",
+    "pos": "RB",
+    "avgPick": 13.5,
+    "avgCost": 45.6
    },
    {
     "name": "James Cook III",
@@ -165,11 +172,11 @@
     "avgCost": 59.9
    },
    {
-    "name": "Kenneth Walker III",
-    "team": "KC",
-    "pos": "RB",
-    "avgPick": 13.5,
-    "avgCost": 45.6
+    "name": "Matthew Stafford",
+    "team": "LAR",
+    "pos": "QB",
+    "avgPick": 98.6,
+    "avgCost": 1.7
    },
    {
     "name": "Amon-Ra St. Brown",
@@ -191,13 +198,6 @@
     "pos": "RB",
     "avgPick": 43.3,
     "avgCost": 15.6
-   },
-   {
-    "name": "Matthew Stafford",
-    "team": "LAR",
-    "pos": "QB",
-    "avgPick": 98.6,
-    "avgCost": 1.7
    },
    {
     "name": "Cam Ward",
@@ -305,6 +305,13 @@
     "avgCost": 26
    },
    {
+    "name": "Blake Corum",
+    "team": "LAR",
+    "pos": "RB",
+    "avgPick": 99.7,
+    "avgCost": 3.1
+   },
+   {
     "name": "Zay Flowers",
     "team": "BAL",
     "pos": "WR",
@@ -338,13 +345,6 @@
     "pos": "WR",
     "avgPick": 5.6,
     "avgCost": 60.9
-   },
-   {
-    "name": "Blake Corum",
-    "team": "LAR",
-    "pos": "RB",
-    "avgPick": 99.7,
-    "avgCost": 3.1
    },
    {
     "name": "Isaiah Likely",
@@ -396,6 +396,13 @@
     "avgCost": 3.5
    },
    {
+    "name": "Emmett Johnson",
+    "team": "KC",
+    "pos": "RB",
+    "avgPick": 115.9,
+    "avgCost": 1.4
+   },
+   {
     "name": "Drake London",
     "team": "ATL",
     "pos": "WR",
@@ -424,13 +431,6 @@
     "avgCost": 7.1
    },
    {
-    "name": "Emmett Johnson",
-    "team": "KC",
-    "pos": "RB",
-    "avgPick": 115.9,
-    "avgCost": 1.4
-   },
-   {
     "name": "Brock Bowers",
     "team": "LV",
     "pos": "TE",
@@ -450,6 +450,13 @@
     "pos": "K",
     "avgPick": 119.3,
     "avgCost": 1.7
+   },
+   {
+    "name": "Travis Kelce",
+    "team": "KC",
+    "pos": "TE",
+    "avgPick": 93.8,
+    "avgCost": 2
    },
    {
     "name": "Vikings",
@@ -478,13 +485,6 @@
     "pos": "QB",
     "avgPick": 121.1,
     "avgCost": 1.2
-   },
-   {
-    "name": "Travis Kelce",
-    "team": "KC",
-    "pos": "TE",
-    "avgPick": 93.8,
-    "avgCost": 2
    },
    {
     "name": "Braelon Allen",
@@ -704,6 +704,13 @@
     "avgCost": 1.9
    },
    {
+    "name": "Josh Downs",
+    "team": "KC",
+    "pos": "WR",
+    "avgPick": 102.2,
+    "avgCost": 1.4
+   },
+   {
     "name": "T.J. Hockenson",
     "team": "MIN",
     "pos": "TE",
@@ -730,6 +737,13 @@
     "pos": "WR",
     "avgPick": 57.1,
     "avgCost": 10.3
+   },
+   {
+    "name": "Chiefs",
+    "team": "KC",
+    "pos": "DST",
+    "avgPick": 129.8,
+    "avgCost": 1.3
    },
    {
     "name": "49ers",
@@ -872,6 +886,13 @@
     "avgCost": 1.2
    },
    {
+    "name": "Rashee Rice",
+    "team": "KC",
+    "pos": "WR",
+    "avgPick": 39,
+    "avgCost": 21
+   },
+   {
     "name": "Jaylen Waddle",
     "team": "DEN",
     "pos": "WR",
@@ -886,18 +907,11 @@
     "avgCost": 13.9
    },
    {
-    "name": "Chiefs",
-    "team": "KC",
+    "name": "Rams",
+    "team": "LAR",
     "pos": "DST",
-    "avgPick": 129.8,
-    "avgCost": 1.3
-   },
-   {
-    "name": "Josh Downs",
-    "team": "KC",
-    "pos": "WR",
-    "avgPick": 102.2,
-    "avgCost": 1.4
+    "avgPick": 89.1,
+    "avgCost": 3.8
    },
    {
     "name": "Breece Hall",
@@ -984,25 +998,11 @@
     "avgCost": 1
    },
    {
-    "name": "Rams",
-    "team": "LAR",
-    "pos": "DST",
-    "avgPick": 89.1,
-    "avgCost": 3.8
-   },
-   {
     "name": "Brenton Strange",
     "team": "JAX",
     "pos": "TE",
     "avgPick": 127.7,
     "avgCost": 1
-   },
-   {
-    "name": "Rashee Rice",
-    "team": "KC",
-    "pos": "WR",
-    "avgPick": 39,
-    "avgCost": 21
    },
    {
     "name": "Jake Elliott",
@@ -1138,6 +1138,13 @@
     "avgCost": 1.9
    },
    {
+    "name": "Xavier Worthy",
+    "team": "KC",
+    "pos": "WR",
+    "avgPick": 126.7,
+    "avgCost": 1.1
+   },
+   {
     "name": "Andy Borregales",
     "team": "NE",
     "pos": "K",
@@ -1227,13 +1234,6 @@
     "pos": "RB",
     "avgPick": 53.8,
     "avgCost": 12.2
-   },
-   {
-    "name": "Xavier Worthy",
-    "team": "KC",
-    "pos": "WR",
-    "avgPick": 126.7,
-    "avgCost": 1.1
    },
    {
     "name": "Mark Andrews",
