@@ -268,8 +268,11 @@ function App() {
         // return landing in a different tab or window from the one that
         // started the login (or storage being blocked), not an attack. Say
         // so instead of silently dropping the user on the home page looking
-        // logged out (Sentry 2026-09-03).
-        logger.error('Yahoo OAuth CSRF validation failed');
+        // logged out (Sentry 2026-09-03). An expected condition the user is
+        // told about, so a warning: an error opens a to-do in the owner's
+        // dashboard and, sent as a bare string, Sentry titled it after a
+        // minified function ("wd", 2026-12-05).
+        logger.warn('Yahoo OAuth CSRF validation failed');
         clearOAuthState();
         takeOAuthReturn(); // discard the stash so a later login can't replay it
         playError();

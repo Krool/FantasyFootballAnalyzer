@@ -40,6 +40,7 @@ const h = vi.hoisted(() => {
     clearOAuthState: vi.fn(),
     takeOAuthReturn: vi.fn(() => null),
     loggerError: vi.fn(),
+    loggerWarn: vi.fn(),
     blockRedirect: false,
     yahooAuthed: false,
   };
@@ -103,7 +104,7 @@ vi.mock('@/utils/analytics', () => ({
 }));
 
 vi.mock('@/utils/logger', () => ({
-  logger: { debug: h.noop, warn: h.noop, error: h.loggerError },
+  logger: { debug: h.noop, warn: h.loggerWarn, error: h.loggerError },
 }));
 
 // Chrome stubs: these tests pin routing, not chrome or page content.
@@ -387,6 +388,9 @@ describe('Yahoo OAuth return (/yahoo-success)', () => {
     // The stash is discarded so a later login can't replay it.
     expect(h.takeOAuthReturn).toHaveBeenCalled();
     expect(screen.getByTestId('loc').textContent).toBe('/');
+    // Expected (a return in another tab) and explained to the user: a warning, never an error.
+    expect(h.loggerWarn).toHaveBeenCalledWith('Yahoo OAuth CSRF validation failed');
+    expect(h.loggerError).not.toHaveBeenCalled();
   });
 
   it('saves the fragment tokens on a valid state and lands home', async () => {
