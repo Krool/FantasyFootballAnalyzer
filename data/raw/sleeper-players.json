@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-05T04:11:05.270Z",
+ "fetchedAt": "2026-12-05T19:02:47.683Z",
  "data": {
   "players": [
    {
@@ -131,7 +131,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 13,
-    "depthChartOrder": 1
+    "depthChartOrder": 2
    },
    {
     "sleeperId": "1373",
@@ -1080,7 +1080,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 9,
-    "depthChartOrder": 2
+    "depthChartOrder": 1
    },
    {
     "sleeperId": "4263",
@@ -3882,7 +3882,7 @@
     "name": "Romeo Doubs",
     "pos": "WR",
     "team": "NE",
-    "status": "Inactive",
+    "status": "Active",
     "injuryStatus": "IR",
     "injuryBodyPart": "Shoulder",
     "injuryNotes": null,
@@ -6807,7 +6807,7 @@
     "name": "Jalen McMillan",
     "pos": "WR",
     "team": "TB",
-    "status": "Inactive",
+    "status": "Active",
     "injuryStatus": "IR",
     "injuryBodyPart": "Knee - PCL",
     "injuryNotes": "Sprain",
@@ -8095,8 +8095,8 @@
     "pos": "TE",
     "team": "CLE",
     "status": "Active",
-    "injuryStatus": "Questionable",
-    "injuryBodyPart": "Concussion",
+    "injuryStatus": null,
+    "injuryBodyPart": null,
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 1,
@@ -10271,7 +10271,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 0,
-    "depthChartOrder": 2
+    "depthChartOrder": 1
    },
    {
     "sleeperId": "13350",
