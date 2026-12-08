@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-07T04:07:13.891Z",
+ "fetchedAt": "2026-12-08T00:17:38.421Z",
  "data": {
   "scoring": "HALF",
   "players": [
@@ -1026,12 +1026,12 @@
    },
    {
     "name": "J.K. Dobbins",
-    "team": "FA",
+    "team": "JAC",
     "pos": "RB",
     "posRank": 31,
     "rank": 86,
     "tier": 5,
-    "bye": null,
+    "bye": 7,
     "rankMin": 55,
     "rankMax": 135,
     "rankStd": 14.21
@@ -3702,12 +3702,12 @@
    },
    {
     "name": "Jaydon Blue",
-    "team": "PHI",
+    "team": "FA",
     "pos": "RB",
     "posRank": 90,
     "rank": 309,
     "tier": 10,
-    "bye": 10,
+    "bye": null,
     "rankMin": 163,
     "rankMax": 495,
     "rankStd": 43.08
@@ -6846,12 +6846,12 @@
    },
    {
     "name": "Devin Duvernay",
-    "team": "FA",
+    "team": "BAL",
     "pos": "WR",
     "posRank": 198,
     "rank": 571,
     "tier": 13,
-    "bye": null,
+    "bye": 13,
     "rankMin": 372,
     "rankMax": 744,
     "rankStd": 144.49
@@ -8214,12 +8214,12 @@
    },
    {
     "name": "Jermar Jefferson",
-    "team": "ARI",
+    "team": "FA",
     "pos": "RB",
     "posRank": 177,
     "rank": 685,
     "tier": 14,
-    "bye": 14,
+    "bye": null,
     "rankMin": 321,
     "rankMax": 705,
     "rankStd": 142.14
