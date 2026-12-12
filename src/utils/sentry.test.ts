@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { scrub, scrubString, isBenignError, isExpectedUserError, isThirdPartyNoise, isProductionHost } from './sentry';
+import { scrub, scrubEvent, scrubString, isBenignError, isExpectedUserError, isThirdPartyNoise, isProductionHost } from './sentry';
 import type { ErrorEvent } from '@sentry/react';
 
 // The homepage manifesto promises "anonymized error logs". These tests pin the
@@ -102,6 +102,12 @@ describe('scrub', () => {
     const serialized = JSON.stringify(scrub(event));
     expect(serialized).not.toContain(ESPN_S2);
     expect(serialized).not.toContain('12345678');
+  });
+
+  it('keeps an event release, even a sha made only of digits', () => {
+    const out = scrubEvent({ release: '3387695', message: 'league 12345678901 failed' });
+    expect(out.release).toBe('3387695');
+    expect(out.message).toBe('league [redacted] failed');
   });
 });
 

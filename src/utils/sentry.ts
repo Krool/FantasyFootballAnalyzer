@@ -80,6 +80,17 @@ export function scrub<T>(value: T): T {
   return value;
 }
 
+// scrub() for a whole event, keeping its release. The release is the build's
+// short commit sha, which the source maps are uploaded under and which
+// identifies no one. A sha made only of digits (about 1 build in 27) matched
+// the numeric-id rule above and reported as "[redacted]", so that build's
+// errors matched no source maps (3387695 was one; 2026-12-11).
+export function scrubEvent<T extends { release?: string }>(event: T): T {
+  const out = scrub(event);
+  if (typeof event.release === 'string') out.release = event.release;
+  return out;
+}
+
 // Expected churn, not actionable signal, and reporting it only drains the
 // free-tier quota:
 //   - Stale-chunk failures after a redeploy: a visitor on an old tab asks for a
@@ -212,7 +223,7 @@ export function initSentry() {
       // user situations before they count against quota. Scrub everything
       // that survives.
       if (isBenignError(event) || isExpectedUserError(event) || isThirdPartyNoise(event)) return null;
-      return scrub(event);
+      return scrubEvent(event);
     },
     beforeBreadcrumb(crumb) {
       if (crumb.data && typeof crumb.data.url === 'string') {
