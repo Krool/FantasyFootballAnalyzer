@@ -259,8 +259,6 @@ export async function exportLeagueReport(league: League) {
     margin: { left: 14 },
   });
 
-  const standingsEndY = lastTableFinalY(doc, yPos);
-
   // Draft Grade Summary (right side)
   doc.setFontSize(12);
   doc.setFont('helvetica', 'bold');
@@ -317,9 +315,6 @@ export async function exportLeagueReport(league: League) {
     tableWidth: halfWidth - 4,
     margin: { left: 14 + halfWidth + 4 },
   });
-
-  const draftEndY = lastTableFinalY(doc, yPos);
-  yPos = Math.max(standingsEndY, draftEndY) + 8;
 
   // ===== PAGE 2: Draft Picks =====
   doc.addPage();
@@ -397,8 +392,6 @@ export async function exportLeagueReport(league: League) {
     headStyles: { fillColor: [239, 68, 68], fontSize: 8 },
     styles: { fontSize: 7 },
   });
-
-  yPos = lastTableFinalY(doc, yPos) + 10;
 
   // ===== PAGE 3: Waiver Wire =====
   doc.addPage();
@@ -495,8 +488,6 @@ export async function exportLeagueReport(league: League) {
     headStyles: { fillColor: [59, 130, 246], fontSize: 8 },
     styles: { fontSize: 7 },
   });
-
-  yPos = lastTableFinalY(doc, yPos) + 10;
 
   // ===== PAGE 4: Trades (if any) =====
   if (league.trades && league.trades.length > 0) {
