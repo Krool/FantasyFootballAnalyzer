@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-21T01:56:17.877Z",
+ "fetchedAt": "2026-12-21T20:02:27.819Z",
  "data": {
   "players": [
    {
@@ -1452,8 +1452,8 @@
     "pos": "QB",
     "team": "PIT",
     "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
+    "injuryStatus": "Questionable",
+    "injuryBodyPart": "Hamstring",
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 8,
@@ -2796,7 +2796,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 6,
-    "depthChartOrder": 2
+    "depthChartOrder": 1
    },
    {
     "sleeperId": "6918",
@@ -3233,8 +3233,8 @@
     "pos": "WR",
     "team": "DET",
     "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
+    "injuryStatus": "Out",
+    "injuryBodyPart": "Ribs",
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 5,
@@ -3866,7 +3866,7 @@
    },
    {
     "sleeperId": "8116",
-    "name": "Pierre Strong Jr.",
+    "name": "Pierre Strong",
     "pos": "RB",
     "team": "PIT",
     "status": "Active",
@@ -5071,7 +5071,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 3,
-    "depthChartOrder": 3
+    "depthChartOrder": 2
    },
    {
     "sleeperId": "9479",
@@ -6384,7 +6384,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 2,
-    "depthChartOrder": 1
+    "depthChartOrder": 4
    },
    {
     "sleeperId": "11558",
@@ -7458,9 +7458,9 @@
     "pos": "WR",
     "team": "TB",
     "status": "Active",
-    "injuryStatus": "Questionable",
-    "injuryBodyPart": "Leg",
-    "injuryNotes": null,
+    "injuryStatus": "Out",
+    "injuryBodyPart": "Ankle",
+    "injuryNotes": "Fracture",
     "injuryStartDate": null,
     "yearsExp": 2,
     "depthChartOrder": 6
@@ -10271,7 +10271,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 0,
-    "depthChartOrder": 4
+    "depthChartOrder": 3
    },
    {
     "sleeperId": "13336",
