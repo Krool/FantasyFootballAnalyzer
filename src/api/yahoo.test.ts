@@ -581,6 +581,42 @@ describe('yahoo enrichPlayersWithStats (no player_points)', () => {
   });
 });
 
+describe('yahoo enrichPlayersWithStats (a pick with no player)', () => {
+  afterAll(() => {
+    vi.unstubAllGlobals();
+    localStorage.removeItem('yahoo_access_token');
+    localStorage.removeItem('yahoo_token_expiry');
+  });
+
+  it('drops the blank pick, so the players batched with it keep their points', async () => {
+    localStorage.setItem('yahoo_access_token', 'test-token');
+    localStorage.setItem('yahoo_token_expiry', String(Date.now() + 60 * 60 * 1000));
+    vi.stubGlobal('fetch', vi.fn(async (input: RequestInfo | URL) => {
+      const body = structuredClone(routeYahooEnrich(String(input))) as any;
+      const results = body?.fantasy_content?.league?.draft_results?.draft_result;
+      if (Array.isArray(results)) {
+        results.push({ pick: '98', round: '15', team_key: TEAM_1 });
+        results.push({ pick: '99', round: '15', team_key: TEAM_2, player_key: '' });
+      }
+      // Yahoo refuses the whole list over one blank key
+      const keys = decodeURIComponent(String(input)).match(/player_keys=([^;/]*)/)?.[1];
+      if (keys !== undefined && keys.split(',').some(k => !/^\d+\.p\.\d+$/.test(k))) {
+        return new Response('Empty player id provided', { status: 400 });
+      }
+      return jsonResponse(body);
+    }));
+    const league = await loadLeague(LEAGUE_KEY);
+    await enrichPlayersWithStats(league);
+    const picks = league.teams.flatMap(t => t.draftPicks ?? []);
+    expect(picks.length).toBeGreaterThan(0);
+    expect(picks.every(p => p.player.id)).toBe(true);
+    expect(picks.find(p => p.player.id === '461.p.100')).toMatchObject({
+      player: { name: 'Josh Allen' },
+      seasonPoints: 350,
+    });
+  });
+});
+
 describe('yahoo enrichPlayersWithStats (weekly data)', () => {
   let league: League;
 

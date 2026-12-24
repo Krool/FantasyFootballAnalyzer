@@ -751,6 +751,9 @@ function parseDraftResults(data: any, teams: Team[]): DraftPick[] {
     const resultsList = Array.isArray(draftResults) ? draftResults : [draftResults];
 
     for (const result of resultsList) {
+      // A pick with no player has no player_key. One blank key in a player_keys
+      // list and Yahoo refuses the whole batch of 25 (400 "Empty player id provided").
+      if (!result?.player_key) continue;
       const teamKey = result.team_key;
       const team = teams.find(t => t.id === teamKey);
 
@@ -1371,7 +1374,7 @@ export async function enrichPlayersWithStats(
     // Also add transaction players
     for (const tx of team.transactions || []) {
       for (const player of tx.adds || []) {
-        playerKeys.add(player.id);
+        if (player.id) playerKeys.add(player.id);
       }
     }
   }
