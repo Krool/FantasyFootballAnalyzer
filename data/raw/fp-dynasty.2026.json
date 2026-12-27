@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-26T16:45:10.890Z",
+ "fetchedAt": "2026-12-27T02:23:00.271Z",
  "data": {
   "scoring": "HALF",
   "players": [
@@ -229,15 +229,15 @@
     "tier": 5
    },
    {
-    "name": "DeVonta Smith",
-    "team": "PHI",
+    "name": "Luther Burden III",
+    "team": "CHI",
     "pos": "WR",
     "rank": 33,
     "tier": 5
    },
    {
-    "name": "Luther Burden III",
-    "team": "CHI",
+    "name": "DeVonta Smith",
+    "team": "PHI",
     "pos": "WR",
     "rank": 34,
     "tier": 5
@@ -264,16 +264,16 @@
     "tier": 5
    },
    {
-    "name": "Emeka Egbuka",
-    "team": "TB",
-    "pos": "WR",
+    "name": "Omarion Hampton",
+    "team": "LAC",
+    "pos": "RB",
     "rank": 38,
     "tier": 5
    },
    {
-    "name": "Omarion Hampton",
-    "team": "LAC",
-    "pos": "RB",
+    "name": "Emeka Egbuka",
+    "team": "TB",
+    "pos": "WR",
     "rank": 39,
     "tier": 5
    },
@@ -320,16 +320,16 @@
     "tier": 6
    },
    {
-    "name": "Jameson Williams",
-    "team": "DET",
-    "pos": "WR",
+    "name": "Harold Fannin Jr.",
+    "team": "CLE",
+    "pos": "TE",
     "rank": 46,
     "tier": 6
    },
    {
-    "name": "Harold Fannin Jr.",
-    "team": "CLE",
-    "pos": "TE",
+    "name": "Jameson Williams",
+    "team": "DET",
+    "pos": "WR",
     "rank": 47,
     "tier": 6
    },
@@ -362,16 +362,16 @@
     "tier": 6
    },
    {
-    "name": "Jordyn Tyson",
-    "team": "NO",
-    "pos": "WR",
+    "name": "Lamar Jackson",
+    "team": "BAL",
+    "pos": "QB",
     "rank": 52,
     "tier": 6
    },
    {
-    "name": "Lamar Jackson",
-    "team": "BAL",
-    "pos": "QB",
+    "name": "Jordyn Tyson",
+    "team": "NO",
+    "pos": "WR",
     "rank": 53,
     "tier": 6
    },
@@ -425,30 +425,30 @@
     "tier": 6
    },
    {
-    "name": "Makai Lemon",
-    "team": "PHI",
-    "pos": "WR",
-    "rank": 61,
-    "tier": 6
-   },
-   {
     "name": "Denzel Boston",
     "team": "CLE",
     "pos": "WR",
-    "rank": 62,
+    "rank": 61,
     "tier": 6
    },
    {
     "name": "Chase Brown",
     "team": "CIN",
     "pos": "RB",
-    "rank": 63,
+    "rank": 62,
     "tier": 6
    },
    {
     "name": "Quinshon Judkins",
     "team": "CLE",
     "pos": "RB",
+    "rank": 63,
+    "tier": 6
+   },
+   {
+    "name": "Makai Lemon",
+    "team": "PHI",
+    "pos": "WR",
     "rank": 64,
     "tier": 6
    },
@@ -576,7 +576,7 @@
     "team": "NYG",
     "pos": "RB",
     "rank": 82,
-    "tier": 7
+    "tier": 8
    },
    {
     "name": "Omar Cooper Jr.",
@@ -614,44 +614,44 @@
     "tier": 8
    },
    {
+    "name": "Pat Bryant",
+    "team": "DEN",
+    "pos": "WR",
+    "rank": 88,
+    "tier": 8
+   },
+   {
     "name": "Davante Adams",
     "team": "LAR",
     "pos": "WR",
-    "rank": 88,
+    "rank": 89,
     "tier": 8
    },
    {
     "name": "Saquon Barkley",
     "team": "PHI",
     "pos": "RB",
-    "rank": 89,
+    "rank": 90,
     "tier": 8
    },
    {
     "name": "Josh Downs",
     "team": "KC",
     "pos": "WR",
-    "rank": 90,
+    "rank": 91,
     "tier": 8
    },
    {
     "name": "Josh Jacobs",
     "team": "GB",
     "pos": "RB",
-    "rank": 91,
+    "rank": 92,
     "tier": 8
    },
    {
     "name": "Jared Goff",
     "team": "DET",
     "pos": "QB",
-    "rank": 92,
-    "tier": 8
-   },
-   {
-    "name": "Pat Bryant",
-    "team": "DEN",
-    "pos": "WR",
     "rank": 93,
     "tier": 8
    },
@@ -698,23 +698,23 @@
     "tier": 8
    },
    {
+    "name": "Caleb Douglas",
+    "team": "MIA",
+    "pos": "WR",
+    "rank": 100,
+    "tier": 8
+   },
+   {
     "name": "Brian Thomas Jr.",
     "team": "JAC",
     "pos": "WR",
-    "rank": 100,
+    "rank": 101,
     "tier": 8
    },
    {
     "name": "Jaxson Dart",
     "team": "NYG",
     "pos": "QB",
-    "rank": 101,
-    "tier": 8
-   },
-   {
-    "name": "Caleb Douglas",
-    "team": "MIA",
-    "pos": "WR",
     "rank": 102,
     "tier": 8
    },
@@ -782,212 +782,212 @@
     "tier": 8
    },
    {
+    "name": "Khalil Shakir",
+    "team": "BUF",
+    "pos": "WR",
+    "rank": 112,
+    "tier": 8
+   },
+   {
     "name": "Bo Nix",
     "team": "DEN",
     "pos": "QB",
-    "rank": 112,
+    "rank": 113,
     "tier": 8
    },
    {
     "name": "Tony Pollard",
     "team": "TEN",
     "pos": "RB",
-    "rank": 113,
-    "tier": 8
+    "rank": 114,
+    "tier": 9
    },
    {
     "name": "T.J. Hockenson",
     "team": "MIN",
     "pos": "TE",
-    "rank": 114,
+    "rank": 115,
     "tier": 9
    },
    {
     "name": "Terry McLaurin",
     "team": "WAS",
     "pos": "WR",
-    "rank": 115,
+    "rank": 116,
     "tier": 9
    },
    {
     "name": "Jayden Higgins",
     "team": "HOU",
     "pos": "WR",
-    "rank": 116,
+    "rank": 117,
     "tier": 9
    },
    {
     "name": "Xavier Worthy",
     "team": "KC",
     "pos": "WR",
-    "rank": 117,
+    "rank": 118,
     "tier": 9
    },
    {
     "name": "Braelon Allen",
     "team": "NYJ",
     "pos": "RB",
-    "rank": 118,
+    "rank": 119,
     "tier": 9
    },
    {
     "name": "Chris Bell",
     "team": "MIA",
     "pos": "WR",
-    "rank": 119,
+    "rank": 120,
     "tier": 9
    },
    {
     "name": "Brenton Strange",
     "team": "JAC",
     "pos": "TE",
-    "rank": 120,
+    "rank": 121,
     "tier": 9
    },
    {
     "name": "Tyler Shough",
     "team": "NO",
     "pos": "QB",
-    "rank": 121,
+    "rank": 122,
     "tier": 9
    },
    {
     "name": "Jakobi Meyers",
     "team": "JAC",
     "pos": "WR",
-    "rank": 122,
+    "rank": 123,
     "tier": 9
    },
    {
     "name": "Rhamondre Stevenson",
     "team": "NE",
     "pos": "RB",
-    "rank": 123,
+    "rank": 124,
     "tier": 9
    },
    {
     "name": "Terrance Ferguson",
     "team": "LAR",
     "pos": "TE",
-    "rank": 124,
+    "rank": 125,
     "tier": 9
    },
    {
     "name": "RJ Harvey",
     "team": "DEN",
     "pos": "RB",
-    "rank": 125,
+    "rank": 126,
     "tier": 9
    },
    {
     "name": "Malachi Fields",
     "team": "NYG",
     "pos": "WR",
-    "rank": 126,
+    "rank": 127,
     "tier": 9
    },
    {
     "name": "Wan'Dale Robinson",
     "team": "TEN",
     "pos": "WR",
-    "rank": 127,
+    "rank": 128,
     "tier": 9
    },
    {
     "name": "Quentin Johnston",
     "team": "LAC",
     "pos": "WR",
-    "rank": 128,
+    "rank": 129,
     "tier": 9
    },
    {
     "name": "Chig Okonkwo",
     "team": "WAS",
     "pos": "TE",
-    "rank": 129,
+    "rank": 130,
     "tier": 9
    },
    {
     "name": "Travis Kelce",
     "team": "KC",
     "pos": "TE",
-    "rank": 130,
+    "rank": 131,
     "tier": 9
    },
    {
     "name": "David Montgomery",
     "team": "HOU",
     "pos": "RB",
-    "rank": 131,
+    "rank": 132,
     "tier": 9
    },
    {
     "name": "Baker Mayfield",
     "team": "TB",
     "pos": "QB",
-    "rank": 132,
+    "rank": 133,
     "tier": 9
    },
    {
     "name": "Rico Dowdle",
     "team": "PIT",
     "pos": "RB",
-    "rank": 133,
+    "rank": 134,
     "tier": 9
    },
    {
     "name": "Germie Bernard",
     "team": "PIT",
     "pos": "WR",
-    "rank": 134,
+    "rank": 135,
     "tier": 9
    },
    {
     "name": "Dallas Goedert",
     "team": "PHI",
     "pos": "TE",
-    "rank": 135,
+    "rank": 136,
     "tier": 9
    },
    {
     "name": "Jacory Croskey-Merritt",
     "team": "WAS",
     "pos": "RB",
-    "rank": 136,
+    "rank": 137,
     "tier": 9
    },
    {
     "name": "Oronde Gadsden II",
     "team": "LAC",
     "pos": "TE",
-    "rank": 137,
+    "rank": 138,
     "tier": 10
    },
    {
     "name": "Mike Washington Jr.",
     "team": "LV",
     "pos": "RB",
-    "rank": 138,
+    "rank": 139,
     "tier": 10
    },
    {
     "name": "Tyler Allgeier",
     "team": "ARI",
     "pos": "RB",
-    "rank": 139,
+    "rank": 140,
     "tier": 10
    },
    {
     "name": "Sam Darnold",
     "team": "SEA",
     "pos": "QB",
-    "rank": 140,
-    "tier": 10
-   },
-   {
-    "name": "Khalil Shakir",
-    "team": "BUF",
-    "pos": "WR",
     "rank": 141,
     "tier": 10
    },
@@ -1048,246 +1048,246 @@
     "tier": 10
    },
    {
-    "name": "Ja'Kobi Lane",
-    "team": "BAL",
-    "pos": "WR",
-    "rank": 150,
-    "tier": 10
-   },
-   {
     "name": "Rachaad White",
     "team": "WAS",
     "pos": "RB",
-    "rank": 151,
+    "rank": 150,
     "tier": 10
    },
    {
     "name": "Stefon Diggs",
     "team": "WAS",
     "pos": "WR",
-    "rank": 152,
+    "rank": 151,
     "tier": 10
    },
    {
     "name": "Juwan Johnson",
     "team": "NO",
     "pos": "TE",
-    "rank": 153,
+    "rank": 152,
     "tier": 10
    },
    {
     "name": "Jordan Mason",
     "team": "MIN",
     "pos": "RB",
-    "rank": 154,
+    "rank": 153,
     "tier": 10
    },
    {
     "name": "Deebo Samuel Sr.",
     "team": "SF",
     "pos": "WR",
-    "rank": 155,
+    "rank": 154,
     "tier": 10
    },
    {
     "name": "Eli Stowers",
     "team": "PHI",
     "pos": "TE",
-    "rank": 156,
+    "rank": 155,
     "tier": 10
    },
    {
     "name": "Chris Rodriguez Jr.",
     "team": "JAC",
     "pos": "RB",
-    "rank": 157,
+    "rank": 156,
     "tier": 10
    },
    {
     "name": "Romeo Doubs",
     "team": "NE",
     "pos": "WR",
-    "rank": 158,
+    "rank": 157,
     "tier": 10
    },
    {
     "name": "Eli Raridon",
     "team": "NE",
     "pos": "TE",
-    "rank": 159,
+    "rank": 158,
     "tier": 10
    },
    {
     "name": "Ted Hurst III",
     "team": "TB",
     "pos": "WR",
-    "rank": 160,
+    "rank": 159,
     "tier": 10
    },
    {
     "name": "Michael Pittman Jr.",
     "team": "PIT",
     "pos": "WR",
-    "rank": 161,
+    "rank": 160,
     "tier": 10
    },
    {
     "name": "Jayden Reed",
     "team": "GB",
     "pos": "WR",
-    "rank": 162,
+    "rank": 161,
     "tier": 10
    },
    {
     "name": "Hunter Henry",
     "team": "NE",
     "pos": "TE",
-    "rank": 163,
+    "rank": 162,
     "tier": 10
    },
    {
     "name": "Brian Robinson Jr.",
     "team": "ATL",
     "pos": "RB",
-    "rank": 164,
-    "tier": 10
-   },
-   {
-    "name": "Courtland Sutton",
-    "team": "DEN",
-    "pos": "WR",
-    "rank": 165,
+    "rank": 163,
     "tier": 10
    },
    {
     "name": "Jake Ferguson",
     "team": "DAL",
     "pos": "TE",
-    "rank": 166,
+    "rank": 164,
     "tier": 10
    },
    {
     "name": "Gunnar Helm",
     "team": "TEN",
     "pos": "TE",
-    "rank": 167,
+    "rank": 165,
     "tier": 10
    },
    {
     "name": "Malik Willis",
     "team": "MIA",
     "pos": "QB",
-    "rank": 168,
+    "rank": 166,
+    "tier": 10
+   },
+   {
+    "name": "Courtland Sutton",
+    "team": "DEN",
+    "pos": "WR",
+    "rank": 167,
     "tier": 10
    },
    {
     "name": "Michael Penix Jr.",
     "team": "ATL",
     "pos": "QB",
-    "rank": 169,
+    "rank": 168,
     "tier": 10
    },
    {
     "name": "Tre' Harris",
     "team": "LAC",
     "pos": "WR",
-    "rank": 170,
+    "rank": 169,
     "tier": 10
    },
    {
     "name": "Malik Washington",
     "team": "MIA",
     "pos": "WR",
-    "rank": 171,
+    "rank": 170,
     "tier": 10
    },
    {
     "name": "Ty Simpson",
     "team": "LAR",
     "pos": "QB",
-    "rank": 172,
+    "rank": 171,
     "tier": 10
    },
    {
     "name": "Kaelon Black",
     "team": "SF",
     "pos": "RB",
-    "rank": 173,
+    "rank": 172,
     "tier": 10
    },
    {
     "name": "Tre Tucker",
     "team": "LV",
     "pos": "WR",
-    "rank": 174,
+    "rank": 173,
     "tier": 10
    },
    {
     "name": "Kirk Cousins",
     "team": "MIN",
     "pos": "QB",
-    "rank": 175,
+    "rank": 174,
     "tier": 10
    },
    {
     "name": "Kyler Murray",
     "team": "MIN",
     "pos": "QB",
-    "rank": 176,
+    "rank": 175,
     "tier": 11
    },
    {
     "name": "J.J. McCarthy",
     "team": "NYG",
     "pos": "QB",
-    "rank": 177,
+    "rank": 176,
     "tier": 11
    },
    {
     "name": "Mason Taylor",
     "team": "NYJ",
     "pos": "TE",
-    "rank": 178,
+    "rank": 177,
     "tier": 11
    },
    {
     "name": "Jonathon Brooks",
     "team": "CAR",
     "pos": "RB",
-    "rank": 179,
+    "rank": 178,
     "tier": 11
    },
    {
     "name": "Travis Hunter",
     "team": "JAC",
     "pos": "WR",
-    "rank": 180,
+    "rank": 179,
     "tier": 11
    },
    {
     "name": "Jaylin Noel",
     "team": "HOU",
     "pos": "WR",
-    "rank": 181,
+    "rank": 180,
     "tier": 11
    },
    {
     "name": "J.K. Dobbins",
     "team": "JAC",
     "pos": "RB",
-    "rank": 182,
+    "rank": 181,
     "tier": 11
    },
    {
     "name": "Dontayvion Wicks",
     "team": "PHI",
     "pos": "WR",
-    "rank": 183,
+    "rank": 182,
     "tier": 11
    },
    {
     "name": "Elic Ayomanor",
     "team": "TEN",
+    "pos": "WR",
+    "rank": 183,
+    "tier": 11
+   },
+   {
+    "name": "Ja'Kobi Lane",
+    "team": "BAL",
     "pos": "WR",
     "rank": 184,
     "tier": 11
@@ -1493,7 +1493,7 @@
     "team": "SEA",
     "pos": "WR",
     "rank": 213,
-    "tier": 12
+    "tier": 11
    },
    {
     "name": "DeMario Douglas",
