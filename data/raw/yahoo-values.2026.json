@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-27T17:15:29.855Z",
+ "fetchedAt": "2026-12-28T02:44:41.445Z",
  "data": {
   "players": [
    {
@@ -445,6 +445,13 @@
     "avgCost": 46.8
    },
    {
+    "name": "Aaron Jones Sr.",
+    "team": "MIN",
+    "pos": "RB",
+    "avgPick": 120.1,
+    "avgCost": 1.5
+   },
+   {
     "name": "Travis Kelce",
     "team": "KC",
     "pos": "TE",
@@ -487,11 +494,11 @@
     "avgCost": 35.6
    },
    {
-    "name": "Baker Mayfield",
-    "team": "TB",
-    "pos": "QB",
-    "avgPick": 124.9,
-    "avgCost": 1.1
+    "name": "Spencer Shrader",
+    "team": "IND",
+    "pos": "K",
+    "avgPick": 123.4,
+    "avgCost": 1.2
    },
    {
     "name": "Braelon Allen",
@@ -1166,6 +1173,20 @@
     "avgCost": 1.1
    },
    {
+    "name": "Jordan Addison",
+    "team": "MIN",
+    "pos": "WR",
+    "avgPick": 114.8,
+    "avgCost": 1.2
+   },
+   {
+    "name": "Jordan Mason",
+    "team": "MIN",
+    "pos": "RB",
+    "avgPick": 110.5,
+    "avgCost": 2.5
+   },
+   {
     "name": "Lamar Jackson",
     "team": "BAL",
     "pos": "QB",
@@ -1199,6 +1220,13 @@
     "pos": "WR",
     "avgPick": 105.2,
     "avgCost": 1.6
+   },
+   {
+    "name": "Rachaad White",
+    "team": "WAS",
+    "pos": "RB",
+    "avgPick": 125.8,
+    "avgCost": 1.4
    },
    {
     "name": "Adonai Mitchell",
@@ -1236,13 +1264,6 @@
     "avgCost": 1.4
    },
    {
-    "name": "Jordan Addison",
-    "team": "MIN",
-    "pos": "WR",
-    "avgPick": 114.8,
-    "avgCost": 1.2
-   },
-   {
     "name": "Kyler Murray",
     "team": "MIN",
     "pos": "QB",
@@ -1250,25 +1271,11 @@
     "avgCost": 1.3
    },
    {
-    "name": "Rachaad White",
-    "team": "WAS",
-    "pos": "RB",
-    "avgPick": 125.8,
-    "avgCost": 1.4
-   },
-   {
     "name": "J.K. Dobbins",
     "team": "JAX",
     "pos": "RB",
     "avgPick": 94.9,
     "avgCost": 2.6
-   },
-   {
-    "name": "Jordan Mason",
-    "team": "MIN",
-    "pos": "RB",
-    "avgPick": 110.5,
-    "avgCost": 2.5
    },
    {
     "name": "Chargers",
@@ -1535,13 +1542,6 @@
     "pos": "K",
     "avgPick": 131.1,
     "avgCost": 1.4
-   },
-   {
-    "name": "TreVeyon Henderson",
-    "team": "NE",
-    "pos": "RB",
-    "avgPick": 71.1,
-    "avgCost": 6.5
    },
    {
     "name": "David Njoku",
