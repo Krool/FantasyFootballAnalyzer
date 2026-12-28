@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-28T02:44:41.445Z",
+ "fetchedAt": "2026-12-28T21:20:06.529Z",
  "data": {
   "players": [
    {
@@ -18,18 +18,18 @@
     "avgCost": 73.7
    },
    {
-    "name": "Jaxon Smith-Njigba",
-    "team": "SEA",
-    "pos": "WR",
-    "avgPick": 7.3,
-    "avgCost": 58.1
-   },
-   {
     "name": "Joe Burrow",
     "team": "CIN",
     "pos": "QB",
     "avgPick": 50.9,
     "avgCost": 7.8
+   },
+   {
+    "name": "Jaxon Smith-Njigba",
+    "team": "SEA",
+    "pos": "WR",
+    "avgPick": 7.3,
+    "avgCost": 58.1
    },
    {
     "name": "Jordan Love",
@@ -74,18 +74,18 @@
     "avgCost": 59.5
    },
    {
-    "name": "Bryce Young",
-    "team": "CAR",
-    "pos": "QB",
-    "avgPick": 104.6,
-    "avgCost": 1.7
-   },
-   {
     "name": "Kirk Cousins",
     "team": "MIN",
     "pos": "QB",
     "avgPick": 105.7,
     "avgCost": 1
+   },
+   {
+    "name": "Bryce Young",
+    "team": "CAR",
+    "pos": "QB",
+    "avgPick": 104.6,
+    "avgCost": 1.7
    },
    {
     "name": "James Cook III",
@@ -130,6 +130,13 @@
     "avgCost": 1.3
    },
    {
+    "name": "Ja'Marr Chase",
+    "team": "CIN",
+    "pos": "WR",
+    "avgPick": 3.9,
+    "avgCost": 64
+   },
+   {
     "name": "Caleb Williams",
     "team": "CHI",
     "pos": "QB",
@@ -158,18 +165,18 @@
     "avgCost": 2.5
    },
    {
+    "name": "Jonathan Taylor",
+    "team": "IND",
+    "pos": "RB",
+    "avgPick": 5.8,
+    "avgCost": 59.9
+   },
+   {
     "name": "Christian Watson",
     "team": "GB",
     "pos": "WR",
     "avgPick": 65,
     "avgCost": 6.4
-   },
-   {
-    "name": "Ja'Marr Chase",
-    "team": "CIN",
-    "pos": "WR",
-    "avgPick": 3.9,
-    "avgCost": 64
    },
    {
     "name": "Javonte Williams",
@@ -200,13 +207,6 @@
     "avgCost": 15.6
    },
    {
-    "name": "Jonathan Taylor",
-    "team": "IND",
-    "pos": "RB",
-    "avgPick": 5.8,
-    "avgCost": 59.9
-   },
-   {
     "name": "Amon-Ra St. Brown",
     "team": "DET",
     "pos": "WR",
@@ -219,6 +219,13 @@
     "pos": "QB",
     "avgPick": 98.6,
     "avgCost": 1.7
+   },
+   {
+    "name": "Jayden Daniels",
+    "team": "WAS",
+    "pos": "QB",
+    "avgPick": 59.2,
+    "avgCost": 5.8
    },
    {
     "name": "Tony Pollard",
@@ -256,13 +263,6 @@
     "avgCost": 40.9
    },
    {
-    "name": "Jayden Daniels",
-    "team": "WAS",
-    "pos": "QB",
-    "avgPick": 59.2,
-    "avgCost": 5.8
-   },
-   {
     "name": "Justin Herbert",
     "team": "LAC",
     "pos": "QB",
@@ -291,6 +291,13 @@
     "avgCost": 1.2
    },
    {
+    "name": "Tee Higgins",
+    "team": "CIN",
+    "pos": "WR",
+    "avgPick": 34.4,
+    "avgCost": 20.8
+   },
+   {
     "name": "Kyren Williams",
     "team": "LAR",
     "pos": "RB",
@@ -298,18 +305,18 @@
     "avgCost": 28
    },
    {
+    "name": "Justin Jefferson",
+    "team": "MIN",
+    "pos": "WR",
+    "avgPick": 13.8,
+    "avgCost": 46.6
+   },
+   {
     "name": "Sam Darnold",
     "team": "SEA",
     "pos": "QB",
     "avgPick": 121.1,
     "avgCost": 1.2
-   },
-   {
-    "name": "Tee Higgins",
-    "team": "CIN",
-    "pos": "WR",
-    "avgPick": 34.4,
-    "avgCost": 20.8
    },
    {
     "name": "Trey McBride",
@@ -324,13 +331,6 @@
     "pos": "RB",
     "avgPick": 73.8,
     "avgCost": 4.9
-   },
-   {
-    "name": "Justin Jefferson",
-    "team": "MIN",
-    "pos": "WR",
-    "avgPick": 13.8,
-    "avgCost": 46.6
    },
    {
     "name": "Bhayshul Tuten",
@@ -501,6 +501,34 @@
     "avgCost": 1.2
    },
    {
+    "name": "Evan McPherson",
+    "team": "CIN",
+    "pos": "K",
+    "avgPick": 140.4,
+    "avgCost": 1.1
+   },
+   {
+    "name": "Baker Mayfield",
+    "team": "TB",
+    "pos": "QB",
+    "avgPick": 124.9,
+    "avgCost": 1.1
+   },
+   {
+    "name": "Will Reichard",
+    "team": "MIN",
+    "pos": "K",
+    "avgPick": 140.5,
+    "avgCost": 1.1
+   },
+   {
+    "name": "Vikings",
+    "team": "MIN",
+    "pos": "DST",
+    "avgPick": 130.6,
+    "avgCost": 1.1
+   },
+   {
     "name": "Braelon Allen",
     "team": "NYJ",
     "pos": "RB",
@@ -515,25 +543,11 @@
     "avgCost": 3
    },
    {
-    "name": "Spencer Shrader",
-    "team": "IND",
-    "pos": "K",
-    "avgPick": 123.4,
-    "avgCost": 1.2
-   },
-   {
     "name": "Garrett Wilson",
     "team": "NYJ",
     "pos": "WR",
     "avgPick": 45.3,
     "avgCost": 14.7
-   },
-   {
-    "name": "Aaron Jones Sr.",
-    "team": "MIN",
-    "pos": "RB",
-    "avgPick": 120.1,
-    "avgCost": 1.5
    },
    {
     "name": "Harold Fannin Jr.",
@@ -550,13 +564,6 @@
     "avgCost": 5.3
    },
    {
-    "name": "Will Reichard",
-    "team": "MIN",
-    "pos": "K",
-    "avgPick": 140.5,
-    "avgCost": 1.1
-   },
-   {
     "name": "Puka Nacua",
     "team": "LAR",
     "pos": "WR",
@@ -564,25 +571,11 @@
     "avgCost": 60.9
    },
    {
-    "name": "Vikings",
-    "team": "MIN",
-    "pos": "DST",
-    "avgPick": 130.6,
-    "avgCost": 1.1
-   },
-   {
     "name": "DeVonta Smith",
     "team": "PHI",
     "pos": "WR",
     "avgPick": 30.3,
     "avgCost": 25.8
-   },
-   {
-    "name": "Evan McPherson",
-    "team": "CIN",
-    "pos": "K",
-    "avgPick": 140.4,
-    "avgCost": 1.1
    },
    {
     "name": "Emmett Johnson",
@@ -645,6 +638,13 @@
     "team": "PIT",
     "pos": "K",
     "avgPick": 131.1,
+    "avgCost": 1.2
+   },
+   {
+    "name": "T.J. Hockenson",
+    "team": "MIN",
+    "pos": "TE",
+    "avgPick": 124.9,
     "avgCost": 1.2
    },
    {
@@ -718,18 +718,18 @@
     "avgCost": 1.3
    },
    {
-    "name": "T.J. Hockenson",
-    "team": "MIN",
-    "pos": "TE",
-    "avgPick": 124.9,
-    "avgCost": 1.2
-   },
-   {
     "name": "Jalen Coker",
     "team": "CAR",
     "pos": "WR",
     "avgPick": 120.9,
     "avgCost": 1.2
+   },
+   {
+    "name": "Jacory Croskey-Merritt",
+    "team": "WAS",
+    "pos": "RB",
+    "avgPick": 104.5,
+    "avgCost": 2
    },
    {
     "name": "Jakobi Meyers",
@@ -823,6 +823,13 @@
     "avgCost": 1.1
    },
    {
+    "name": "Tyler Warren",
+    "team": "IND",
+    "pos": "TE",
+    "avgPick": 47.8,
+    "avgCost": 13.2
+   },
+   {
     "name": "Sam LaPorta",
     "team": "DET",
     "pos": "TE",
@@ -863,6 +870,13 @@
     "pos": "RB",
     "avgPick": 12.1,
     "avgCost": 50
+   },
+   {
+    "name": "Bengals",
+    "team": "CIN",
+    "pos": "DST",
+    "avgPick": 125,
+    "avgCost": 1
    },
    {
     "name": "Daniel Jones",
@@ -928,13 +942,6 @@
     "avgCost": 1.3
    },
    {
-    "name": "Jacory Croskey-Merritt",
-    "team": "WAS",
-    "pos": "RB",
-    "avgPick": 104.5,
-    "avgCost": 2
-   },
-   {
     "name": "Ladd McConkey",
     "team": "LAC",
     "pos": "WR",
@@ -998,13 +1005,6 @@
     "avgCost": 1.2
    },
    {
-    "name": "Bengals",
-    "team": "CIN",
-    "pos": "DST",
-    "avgPick": 125,
-    "avgCost": 1
-   },
-   {
     "name": "Breece Hall",
     "team": "NYJ",
     "pos": "RB",
@@ -1024,13 +1024,6 @@
     "pos": "WR",
     "avgPick": 118.5,
     "avgCost": 1
-   },
-   {
-    "name": "Tyler Warren",
-    "team": "IND",
-    "pos": "TE",
-    "avgPick": 47.8,
-    "avgCost": 13.2
    },
    {
     "name": "Fernando Mendoza",
@@ -1376,6 +1369,13 @@
     "avgCost": 3.3
    },
    {
+    "name": "Chig Okonkwo",
+    "team": "WAS",
+    "pos": "TE",
+    "avgPick": 126.3,
+    "avgCost": 1.1
+   },
+   {
     "name": "Eagles",
     "team": "PHI",
     "pos": "DST",
@@ -1409,13 +1409,6 @@
     "pos": "RB",
     "avgPick": 124.3,
     "avgCost": 2.5
-   },
-   {
-    "name": "Chig Okonkwo",
-    "team": "WAS",
-    "pos": "TE",
-    "avgPick": 126.3,
-    "avgCost": 1.1
    },
    {
     "name": "Brian Robinson Jr.",
@@ -1542,6 +1535,13 @@
     "pos": "K",
     "avgPick": 131.1,
     "avgCost": 1.4
+   },
+   {
+    "name": "TreVeyon Henderson",
+    "team": "NE",
+    "pos": "RB",
+    "avgPick": 71.1,
+    "avgCost": 6.5
    },
    {
     "name": "David Njoku",
