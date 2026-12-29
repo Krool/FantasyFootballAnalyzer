@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-29T04:36:09.474Z",
+ "fetchedAt": "2026-12-29T18:29:22.201Z",
  "data": {
   "players": [
    {
@@ -1173,7 +1173,7 @@
     "avgCost": 2.6
    },
    {
-    "name": "Buffalo",
+    "name": "Bills",
     "team": "BUF",
     "pos": "DST",
     "avgPick": 126.4,
@@ -1194,7 +1194,7 @@
     "avgCost": 6
    },
    {
-    "name": "New York",
+    "name": "Giants",
     "team": "NYG",
     "pos": "DST",
     "avgPick": 124.7,
@@ -1215,7 +1215,7 @@
     "avgCost": 2.5
    },
    {
-    "name": "Los Angeles",
+    "name": "Chargers",
     "team": "LAC",
     "pos": "DST",
     "avgPick": 139.4,
@@ -1243,7 +1243,7 @@
     "avgCost": 1.2
    },
    {
-    "name": "Baltimore",
+    "name": "Ravens",
     "team": "BAL",
     "pos": "DST",
     "avgPick": 135.2,
@@ -1271,11 +1271,46 @@
     "avgCost": 1
    },
    {
-    "name": "Ravens",
-    "team": "BAL",
-    "pos": "DST",
-    "avgPick": 135.2,
+    "name": "Colston Loveland",
+    "team": "CHI",
+    "pos": "TE",
+    "avgPick": 41.6,
+    "avgCost": 18.4
+   },
+   {
+    "name": "Kyler Murray",
+    "team": "MIN",
+    "pos": "QB",
+    "avgPick": 114.1,
+    "avgCost": 1.3
+   },
+   {
+    "name": "Kenyon Sadiq",
+    "team": "NYJ",
+    "pos": "TE",
+    "avgPick": 126.8,
+    "avgCost": 1.2
+   },
+   {
+    "name": "Omar Cooper Jr.",
+    "team": "NYJ",
+    "pos": "WR",
+    "avgPick": 111.2,
     "avgCost": 1.1
+   },
+   {
+    "name": "Mark Andrews",
+    "team": "BAL",
+    "pos": "TE",
+    "avgPick": 113.9,
+    "avgCost": 1.2
+   },
+   {
+    "name": "Greg Dulcich",
+    "team": "MIA",
+    "pos": "TE",
+    "avgPick": 129.6,
+    "avgCost": 1.2
    },
    {
     "name": "Xavier Worthy",
@@ -1292,13 +1327,6 @@
     "avgCost": 1.4
    },
    {
-    "name": "Greg Dulcich",
-    "team": "MIA",
-    "pos": "TE",
-    "avgPick": 129.6,
-    "avgCost": 1.2
-   },
-   {
     "name": "Kenny Gainwell",
     "team": "TB",
     "pos": "RB",
@@ -1313,32 +1341,11 @@
     "avgCost": 12.2
    },
    {
-    "name": "Kenyon Sadiq",
-    "team": "NYJ",
-    "pos": "TE",
-    "avgPick": 126.8,
-    "avgCost": 1.2
-   },
-   {
     "name": "Romeo Doubs",
     "team": "NE",
     "pos": "WR",
     "avgPick": 130.3,
     "avgCost": 1.1
-   },
-   {
-    "name": "Mark Andrews",
-    "team": "BAL",
-    "pos": "TE",
-    "avgPick": 113.9,
-    "avgCost": 1.2
-   },
-   {
-    "name": "Kayshon Boutte",
-    "team": "HOU",
-    "pos": "WR",
-    "avgPick": 125.4,
-    "avgCost": 1
    },
    {
     "name": "Rico Dowdle",
