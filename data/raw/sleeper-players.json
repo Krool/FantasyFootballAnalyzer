@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-28T21:20:03.278Z",
+ "fetchedAt": "2026-12-29T04:36:06.904Z",
  "data": {
   "players": [
    {
@@ -984,8 +984,8 @@
     "pos": "RB",
     "team": "CIN",
     "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
+    "injuryStatus": "Questionable",
+    "injuryBodyPart": "Knee",
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 9,
@@ -1626,7 +1626,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 8,
-    "depthChartOrder": null
+    "depthChartOrder": 3
    },
    {
     "sleeperId": "5119",
@@ -2458,7 +2458,7 @@
     "injuryNotes": "Surgery",
     "injuryStartDate": null,
     "yearsExp": 7,
-    "depthChartOrder": 6
+    "depthChartOrder": 5
    },
    {
     "sleeperId": "6650",
@@ -2752,8 +2752,8 @@
     "pos": "TE",
     "team": "LAR",
     "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
+    "injuryStatus": "Questionable",
+    "injuryBodyPart": "Hip",
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 6,
@@ -3246,8 +3246,8 @@
     "pos": "WR",
     "team": "DET",
     "status": "Active",
-    "injuryStatus": "Questionable",
-    "injuryBodyPart": "Ribs",
+    "injuryStatus": null,
+    "injuryBodyPart": null,
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 5,
@@ -3381,7 +3381,7 @@
     "injuryNotes": "Sprain",
     "injuryStartDate": null,
     "yearsExp": 5,
-    "depthChartOrder": 7
+    "depthChartOrder": 8
    },
    {
     "sleeperId": "7588",
@@ -3654,7 +3654,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 5,
-    "depthChartOrder": 6
+    "depthChartOrder": 7
    },
    {
     "sleeperId": "7812",
@@ -3759,6 +3759,19 @@
     "injuryStartDate": null,
     "yearsExp": 1,
     "depthChartOrder": null
+   },
+   {
+    "sleeperId": "7943",
+    "name": "Zach Davidson",
+    "pos": "TE",
+    "team": "BUF",
+    "status": "Active",
+    "injuryStatus": null,
+    "injuryBodyPart": null,
+    "injuryNotes": null,
+    "injuryStartDate": null,
+    "yearsExp": 5,
+    "depthChartOrder": 4
    },
    {
     "sleeperId": "7946",
@@ -4083,7 +4096,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 4,
-    "depthChartOrder": 8
+    "depthChartOrder": 9
    },
    {
     "sleeperId": "8136",
@@ -4298,10 +4311,10 @@
     "name": "Malik Willis",
     "pos": "QB",
     "team": "MIA",
-    "status": "Active",
-    "injuryStatus": "Questionable",
-    "injuryBodyPart": "Groin",
-    "injuryNotes": null,
+    "status": "Inactive",
+    "injuryStatus": "Out",
+    "injuryBodyPart": "Abdomen",
+    "injuryNotes": "Surgery",
     "injuryStartDate": null,
     "yearsExp": 4,
     "depthChartOrder": 1
@@ -4494,12 +4507,12 @@
     "pos": "RB",
     "team": "DET",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": "Out",
     "injuryBodyPart": "Ankle",
     "injuryNotes": "Sprain",
     "injuryStartDate": null,
     "yearsExp": 4,
-    "depthChartOrder": 3
+    "depthChartOrder": 4
    },
    {
     "sleeperId": "8206",
@@ -5812,7 +5825,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 3,
-    "depthChartOrder": 2
+    "depthChartOrder": 3
    },
    {
     "sleeperId": "10867",
@@ -5832,7 +5845,7 @@
     "name": "Luke Schoonmaker",
     "pos": "TE",
     "team": "DAL",
-    "status": "Active",
+    "status": "Inactive",
     "injuryStatus": "Out",
     "injuryBodyPart": "Ankle",
     "injuryNotes": null,
@@ -5994,7 +6007,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 3,
-    "depthChartOrder": 6
+    "depthChartOrder": null
    },
    {
     "sleeperId": "11199",
@@ -6046,7 +6059,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 3,
-    "depthChartOrder": 4
+    "depthChartOrder": 3
    },
    {
     "sleeperId": "11245",
@@ -6358,7 +6371,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 3,
-    "depthChartOrder": null
+    "depthChartOrder": 6
    },
    {
     "sleeperId": "11533",
@@ -6592,7 +6605,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 2,
-    "depthChartOrder": 4
+    "depthChartOrder": 5
    },
    {
     "sleeperId": "11579",
@@ -7060,7 +7073,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 2,
-    "depthChartOrder": 6
+    "depthChartOrder": 7
    },
    {
     "sleeperId": "11637",
@@ -7177,7 +7190,7 @@
     "injuryNotes": "Stinger",
     "injuryStartDate": null,
     "yearsExp": 2,
-    "depthChartOrder": 10
+    "depthChartOrder": 11
    },
    {
     "sleeperId": "11651",
@@ -8472,12 +8485,12 @@
     "pos": "WR",
     "team": "DET",
     "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
+    "injuryStatus": "Out",
+    "injuryBodyPart": "Coach's Decision",
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 1,
-    "depthChartOrder": 3
+    "depthChartOrder": 8
    },
    {
     "sleeperId": "12536",
@@ -8542,7 +8555,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 1,
-    "depthChartOrder": 6
+    "depthChartOrder": 8
    },
    {
     "sleeperId": "12542",
@@ -8633,7 +8646,7 @@
     "injuryNotes": "Surgery",
     "injuryStartDate": null,
     "yearsExp": 1,
-    "depthChartOrder": 11
+    "depthChartOrder": 12
    },
    {
     "sleeperId": "12656",
@@ -8758,8 +8771,8 @@
     "pos": "TE",
     "team": "NYG",
     "status": "Active",
-    "injuryStatus": null,
-    "injuryBodyPart": null,
+    "injuryStatus": "Out",
+    "injuryBodyPart": "Coach's Decision",
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 1,
@@ -8867,7 +8880,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 1,
-    "depthChartOrder": 4
+    "depthChartOrder": 5
    },
    {
     "sleeperId": "12773",
@@ -9374,7 +9387,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 1,
-    "depthChartOrder": null
+    "depthChartOrder": 1
    },
    {
     "sleeperId": "13074",
@@ -9491,7 +9504,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 1,
-    "depthChartOrder": 7
+    "depthChartOrder": 8
    },
    {
     "sleeperId": "13151",
@@ -10778,7 +10791,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 0,
-    "depthChartOrder": 6
+    "depthChartOrder": 7
    },
    {
     "sleeperId": "13424",
@@ -10973,7 +10986,7 @@
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 0,
-    "depthChartOrder": 8
+    "depthChartOrder": 11
    },
    {
     "sleeperId": "13516",
@@ -11410,12 +11423,25 @@
     "pos": "K",
     "team": "NYG",
     "status": "Active",
+    "injuryStatus": "Out",
+    "injuryBodyPart": "Coach's Decision",
+    "injuryNotes": null,
+    "injuryStartDate": null,
+    "yearsExp": 0,
+    "depthChartOrder": 2
+   },
+   {
+    "sleeperId": "13850",
+    "name": "Octavian Smith Jr.",
+    "pos": "WR",
+    "team": "BAL",
+    "status": "Active",
     "injuryStatus": null,
     "injuryBodyPart": null,
     "injuryNotes": null,
     "injuryStartDate": null,
     "yearsExp": 0,
-    "depthChartOrder": 1
+    "depthChartOrder": null
    },
    {
     "sleeperId": "13861",
